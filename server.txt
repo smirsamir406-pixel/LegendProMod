@@ -1,0 +1,5 @@
+# LegendPro server file (GitHub: server.txt). Edit these lines any time, the game reads them.
+name=FeatherCubeLand
+ip=FCL.minecraft.pe
+port=19132
+discord=https://discord.gg/YOUR_INVITE
